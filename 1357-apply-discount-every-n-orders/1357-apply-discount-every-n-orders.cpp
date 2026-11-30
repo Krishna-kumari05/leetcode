@@ -27,6 +27,7 @@ public:
     }
 };
 
+
 /**
  * Your Cashier object will be instantiated and called as such:
  * Cashier* obj = new Cashier(n, discount, products, prices);
